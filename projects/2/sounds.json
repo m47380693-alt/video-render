@@ -1,0 +1,70 @@
+[
+ {
+  "t": 43.56666666666667,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 45.3,
+  "type": "pop_soft",
+  "gain": -3
+ },
+ {
+  "t": 56.86666666666667,
+  "type": "whoosh"
+ },
+ {
+  "t": 64.8,
+  "type": "transition",
+  "gain": -6
+ },
+ {
+  "t": 64.8,
+  "type": "riser_fear",
+  "gain": -6
+ },
+ {
+  "t": 67,
+  "type": "whoosh"
+ },
+ {
+  "t": 69,
+  "type": "whoosh"
+ },
+ {
+  "t": 75.8,
+  "type": "whoosh"
+ },
+ {
+  "t": 77,
+  "type": "riser",
+  "gain": -5
+ },
+ {
+  "t": 81.86666666666666,
+  "type": "whoosh"
+ },
+ {
+  "t": 85.6,
+  "type": "whoosh"
+ },
+ {
+  "t": 102.49,
+  "type": "riser_burst",
+  "gain": -4
+ },
+ {
+  "t": 105.9,
+  "type": "transition",
+  "gain": -6
+ },
+ {
+  "t": 122.13333333333334,
+  "type": "whoosh"
+ },
+ {
+  "t": 145.83333333333334,
+  "type": "transition",
+  "gain": -6
+ }
+]
