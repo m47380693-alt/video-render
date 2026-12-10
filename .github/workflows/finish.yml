@@ -29,6 +29,8 @@ jobs:
           path: parts2
           run-id: ${{ github.event.inputs.run2 }}
           github-token: ${{ github.token }}
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Join and add the sound
         run: |
           for p in $(echo '${{ github.event.inputs.redo }}' | tr -d '[] ' | tr ',' ' '); do rm -rf parts/part-$p; cp -r parts2/part-$p parts/part-$p; done
