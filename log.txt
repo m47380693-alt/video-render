@@ -1,0 +1,354 @@
+, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 35/240, time remaining: 1h 42m 53s
+Rendered 36/240, time remaining: 1h 42m 28s
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 36/240, time remaining: 1h 42m 28s
+Rendered 37/240, time remaining: 1h 42m 2s
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 37/240, time remaining: 1h 42m 2s
+Rendered 38/240, time remaining: 1h 41m 36s
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 38/240, time remaining: 1h 41m 36s
+Rendered 39/240, time remaining: 1h 41m 7s
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 0, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 39/240, time remaining: 1h 41m 7s
+Rendered 40/240, time remaining: 1h 40m 31s
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+[40m Tab 1, node_modules/three/build/three.core.js:2014 [49m [33mTHREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.[39m
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
+Rendered 40/240, time remaining: 1h 40m 31s
